@@ -1,0 +1,503 @@
+{
+ "Room_Console_Paint": {
+  "runs": [
+   [
+    2772,
+    "satin"
+   ],
+   [
+    18600,
+    "bisque"
+   ],
+   [
+    50676,
+    "leaf"
+   ],
+   [
+    65004,
+    "paper"
+   ]
+  ],
+  "leaf": 0
+ },
+ "Room_Console_Wood": {
+  "runs": [
+   [
+    5844,
+    "beech"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_Desk_Paint": {
+  "runs": [
+   [
+    6408,
+    "satin"
+   ],
+   [
+    7932,
+    "enamel"
+   ],
+   [
+    29280,
+    "brushed"
+   ],
+   [
+    71226,
+    "enamel"
+   ],
+   [
+    78906,
+    "brushed"
+   ],
+   [
+    81570,
+    "enamel"
+   ],
+   [
+    95898,
+    "paper"
+   ],
+   [
+    98178,
+    "bisque"
+   ],
+   [
+    99186,
+    "beech"
+   ],
+   [
+    100314,
+    "paper"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_Desk_Wood": {
+  "runs": [
+   [
+    3276,
+    "beech"
+   ],
+   [
+    4560,
+    "satin"
+   ],
+   [
+    4872,
+    "beech"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_East_Cloth": {
+  "runs": [
+   [
+    27,
+    "flannel"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_East_Paint": {
+  "runs": [
+   [
+    6324,
+    "paper"
+   ],
+   [
+    22152,
+    "bisque"
+   ],
+   [
+    54228,
+    "leaf"
+   ],
+   [
+    56952,
+    "paper"
+   ],
+   [
+    58092,
+    "satin"
+   ],
+   [
+    61380,
+    "paper"
+   ]
+  ],
+  "leaf": 23992
+ },
+ "Room_East_Wall": {
+  "runs": [
+   [
+    16008,
+    "lime"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_East_Wood": {
+  "runs": [
+   [
+    678,
+    "beech"
+   ],
+   [
+    13782,
+    "trim"
+   ],
+   [
+    16308,
+    "beech"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_Floor_Oak": {
+  "runs": [
+   [
+    138624,
+    "plank"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_Floor_Wood": {
+  "runs": [
+   [
+    564,
+    "beech"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_Library_Paint": {
+  "runs": [
+   [
+    10728,
+    "satin"
+   ],
+   [
+    43056,
+    "paper"
+   ],
+   [
+    44184,
+    "satin"
+   ],
+   [
+    44748,
+    "paper"
+   ],
+   [
+    46464,
+    "beech"
+   ],
+   [
+    48180,
+    "paper"
+   ],
+   [
+    52932,
+    "satin"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_Library_Wood": {
+  "runs": [
+   [
+    13152,
+    "beech"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_North_Cloth": {
+  "runs": [
+   [
+    21840,
+    "linen"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_North_Paint": {
+  "runs": [
+   [
+    564,
+    "paper"
+   ],
+   [
+    8352,
+    "satin"
+   ],
+   [
+    10512,
+    "paper"
+   ],
+   [
+    15480,
+    "satin"
+   ],
+   [
+    29808,
+    "paper"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_North_Wall": {
+  "runs": [
+   [
+    15684,
+    "lime"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_North_Wood": {
+  "runs": [
+   [
+    678,
+    "beech"
+   ],
+   [
+    13782,
+    "trim"
+   ],
+   [
+    18372,
+    "beech"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_Reading_Cloth": {
+  "runs": [
+   [
+    9372,
+    "flannel"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_Reading_Paint": {
+  "runs": [
+   [
+    16824,
+    "beech"
+   ],
+   [
+    26748,
+    "flannel"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_Rug_Cloth": {
+  "runs": [
+   [
+    37548,
+    "loops"
+   ],
+   [
+    41580,
+    "binding"
+   ],
+   [
+    99924,
+    "loops"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_Settee_Cloth": {
+  "runs": [
+   [
+    28710,
+    "flannel"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_Settee_Wood": {
+  "runs": [
+   [
+    4560,
+    "beech"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_South_Cloth": {
+  "runs": [
+   [
+    14427,
+    "flannel"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_South_Paint": {
+  "runs": [
+   [
+    564,
+    "paper"
+   ],
+   [
+    11796,
+    "satin"
+   ],
+   [
+    23964,
+    "paper"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_South_Wall": {
+  "runs": [
+   [
+    16008,
+    "lime"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_South_Wood": {
+  "runs": [
+   [
+    564,
+    "beech"
+   ],
+   [
+    13668,
+    "trim"
+   ],
+   [
+    18372,
+    "beech"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_Sprout_Paint": {
+  "runs": [
+   [
+    15828,
+    "bisque"
+   ],
+   [
+    47904,
+    "leaf"
+   ]
+  ],
+  "leaf": 46354
+ },
+ "Room_Stool_Cloth": {
+  "runs": [
+   [
+    2184,
+    "flannel"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_Stool_Paint": {
+  "runs": [
+   [
+    360,
+    "paper"
+   ],
+   [
+    2616,
+    "satin"
+   ],
+   [
+    2976,
+    "paper"
+   ],
+   [
+    3336,
+    "satin"
+   ],
+   [
+    3696,
+    "paper"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_Stool_Wood": {
+  "runs": [
+   [
+    9072,
+    "beech"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_West_Cloth": {
+  "runs": [
+   [
+    14427,
+    "flannel"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_West_Paint": {
+  "runs": [
+   [
+    6324,
+    "paper"
+   ],
+   [
+    22152,
+    "bisque"
+   ],
+   [
+    54228,
+    "leaf"
+   ],
+   [
+    56952,
+    "paper"
+   ],
+   [
+    58092,
+    "satin"
+   ]
+  ],
+  "leaf": 64020
+ },
+ "Room_West_Wall": {
+  "runs": [
+   [
+    16008,
+    "lime"
+   ]
+  ],
+  "leaf": null
+ },
+ "Room_West_Wood": {
+  "runs": [
+   [
+    678,
+    "beech"
+   ],
+   [
+    13782,
+    "trim"
+   ],
+   [
+    15744,
+    "beech"
+   ]
+  ],
+  "leaf": null
+ }
+}

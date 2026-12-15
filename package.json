@@ -1,0 +1,18 @@
+{
+  "name": "muse-monster-room",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host localhost --port 5173 --strictPort",
+    "build": "vite build",
+    "test": "node test/navigation.test.js && node test/assets.test.js",
+    "preview": "vite preview --host localhost"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "vite": "^7.3.1"
+  }
+}
