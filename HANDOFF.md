@@ -14,6 +14,10 @@
   style="display:block;width:100%;height:100dvh;border:0"></iframe>
 ```
 
+## 後續開發與派工
+
+每次新建 Space、開發頁面、新增功能或修復 BUG 前，先讀並遵循 [SPACE_DEVELOPMENT.md](SPACE_DEVELOPMENT.md) 全文。派工給 Codex 必須提供同版原檔或全文。可在倉庫根目錄執行 `node scripts/space-brief.mjs 任務.md`，將含指南的工單輸出到終端機。這個工具不會送出工單。私人任務檔請保留在倉庫外。修好通用 BUG 後依指南第 5 節回寫原因、解法及預防措施，第 6 節回報實測證據。
+
 ## 宿主驗收
 
 - 確認能執行 JavaScript 模組、WebGL 2、同源 fetch 和 GLB 內嵌貼圖的 blob URL。若宿主限制 iframe 或檔案大小，先核對平台能力。正式 Meta Muse AI 的配額和嵌入權限需在目標空間驗證。

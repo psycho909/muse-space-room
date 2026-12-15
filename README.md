@@ -4,6 +4,8 @@ Meta Muse AI 空間用的獨立 3D 房間。角色會自動閒逛，也能點選
 
 **交接請先讀 [給 Meta Muse AI 的放置說明](HANDOFF.md)。** 網站原始碼在倉庫根目錄，建置後發布整個 `dist/`。
 
+新建 Space、開發頁面、增加功能或修復 BUG 前必讀 [Space 共用開發規範](SPACE_DEVELOPMENT.md)。派工給 Codex 時請一併提供完整文件。
+
 ![膽子小的小窩](docs/room.png)
 
 ## 啟動
